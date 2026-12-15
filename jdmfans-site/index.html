@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JDMFans.com — Legendary Japanese cars</title>
+<meta name="description" content="A photo gallery of legendary JDM cars: browse, filter and save your favourites.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="wrap">
+      <h1><span>Legends of the</span><span>Japanese roads</span></h1>
+      <p class="lead">Thirteen cars that defined Japanese performance, from the 2000GT to the R34. Browse the gallery, filter by brand or decade and save the ones you love.</p>
+      <p class="cta"><a class="btn primary" href="gallery.html">Explore the gallery</a><a class="btn" href="timeline.html">View timeline</a></p>
+    </div>
+  </section>
+  <section class="wrap stats" aria-label="The collection in numbers">
+    <div><b data-count="cars">0</b><span>legendary cars</span></div>
+    <div><b data-count="brands">0</b><span>brands</span></div>
+    <div><b data-count="decades">0</b><span>decades</span></div>
+  </section>
+  <section class="wrap section">
+    <h2>Featured legends</h2>
+    <div id="featured" class="grid"></div>
+  </section>
+  <section class="wrap section" id="favs" hidden>
+    <h2>Your favourites</h2>
+    <ul id="favlist" class="favlist"></ul>
+  </section>
+</main>
+<script src="js/cars.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

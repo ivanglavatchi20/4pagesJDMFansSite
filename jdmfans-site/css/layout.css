@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+[hidden] {
+    display: none !important;
+}
+ul {
+    list-style: none;
+}
+.wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.narrow {
+    max-width: 680px;
+}
+main {
+    min-height: 60vh;
+    padding-bottom: 32px;
+}
+main.wrap {
+    padding-top: 48px;
+}
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+}
+.bar nav {
+    display: flex;
+    gap: 24px;
+}
+.burger {
+    display: none;
+}
+.footer {
+    margin-top: 64px;
+    padding: 16px 0;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+}
+.hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    min-height: min(86vh, 700px);
+    padding: 96px 0 56px;
+}
+.hero .wrap {
+    position: relative;
+    width: 100%;
+}
+.sun {
+    position: absolute;
+    right: -8vw;
+    top: 50%;
+    translate: 0 -50%;
+    width: clamp(300px, 52vw, 680px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+.cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+}
+.stats {
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+}
+.stats div {
+    flex: 1;
+    padding-left: 24px;
+    border-left: 2px solid var(--accent);
+}
+.section {
+    margin-top: 80px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+.favlist {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    align-items: end;
+    margin: 32px 0 16px;
+}
+.product {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 24px;
+}
+.prevnext {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 40px;
+}
+.timeline {
+    margin: 24px 0 0 8px;
+    padding-left: 32px;
+    border-left: 3px solid var(--accent);
+}
+.two-col {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-top: 24px;
+}
+form {
+    display: grid;
+    gap: 16px;
+    margin-top: 24px;
+}

@@ -1,0 +1,44 @@
+:root {
+    --surface-2: #242733;
+    --error: #ff6b6b;
+    --ok: #3fb27f;
+}
+::selection {
+    background: var(--accent);
+    color: #fff;
+}
+.photo {
+    background: linear-gradient(135deg, var(--surface-2), #14161c);
+}
+.sun {
+    background: radial-gradient(circle at 35% 35%, #ff3b3b, var(--accent) 60%);
+    box-shadow: 0 0 140px rgba(230, 0, 18, .35);
+}
+.hero h1, .hero .lead {
+    text-shadow: 0 2px 20px rgba(14, 15, 19, .7);
+}
+.hero .lead {
+    color: var(--text);
+}
+.btn.primary {
+    background: var(--text);
+    color: var(--bg);
+}
+.btn.primary:hover {
+    background: #fff;
+}
+.bad {
+    border-color: var(--error);
+}
+.good {
+    border-color: var(--ok);
+}
+.error {
+    color: var(--error);
+}
+.thanks {
+    border-color: var(--ok);
+}
+.check {
+    background: var(--ok);
+}

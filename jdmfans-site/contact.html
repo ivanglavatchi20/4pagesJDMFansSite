@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — JDMFans.com</title>
+<meta name="description" content="Suggest a car for the gallery or report a mistake.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="wrap narrow">
+  <h1>Contact &amp; submit a car</h1>
+  <p class="lead">Is a legend missing? Did you find a mistake? Write to us.</p>
+  <form id="form" novalidate>
+    <label>Name<input id="name" type="text" autocomplete="name"><small class="error"></small></label>
+    <label>E-mail<input id="email" type="email" autocomplete="email"><small class="error"></small></label>
+    <label>Subject<select id="subject"><option value="">Choose a subject</option><option>Suggest a car</option><option>Report an error</option><option>Other</option></select><small class="error"></small></label>
+    <label id="carlabel" hidden>Car name<input id="car" type="text"><small class="error"></small></label>
+    <label>Message<textarea id="message" rows="5" maxlength="600"></textarea><small class="error"></small></label>
+    <p><button class="btn primary" type="submit">Send</button></p>
+  </form>
+  <div id="thanks" class="thanks" hidden>
+    <div class="check">&#10003;</div>
+    <h2>Thank you, <span id="who"></span>!</h2>
+    <p id="what"></p>
+    <a class="btn primary" href="index.html">Back to home</a><button id="again" class="btn" type="button">Send another</button>
+  </div>
+</main>
+<script src="js/cars.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

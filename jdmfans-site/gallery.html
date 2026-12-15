@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — JDMFans.com</title>
+<meta name="description" content="Search and filter the legendary JDM cars by brand, decade or name.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>Gallery</h1>
+  <p class="lead">Search the legends and filter them by brand or decade. Click a car to read its story.</p>
+  <div class="filters">
+    <label>Brand<select id="brand"><option value="">All</option></select></label>
+    <label>Decade<select id="decade"><option value="">All</option></select></label>
+    <label>Search<input id="search" type="search" placeholder="Search by name..."></label>
+    <label><input id="onlyfav" type="checkbox">Favourites only</label>
+    <button class="btn reset" type="button">Reset</button>
+  </div>
+  <p id="count"></p>
+  <div id="grid" class="grid"></div>
+  <div id="empty" class="empty" hidden>
+    <h2>No cars found</h2>
+    <p>Try another brand or decade.</p>
+    <p><button class="btn primary reset" type="button">Reset filters</button></p>
+  </div>
+</main>
+<script src="js/cars.js"></script>
+<script src="js/common.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>

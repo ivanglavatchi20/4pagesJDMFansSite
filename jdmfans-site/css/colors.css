@@ -1,0 +1,12 @@
+:root {
+    --bg: #0E0F13;
+    --surface: #1A1C23;
+    --accent: #E60012;
+    --text: #F2F2F2;
+    --muted: #8C93A0;
+    --line: #2a2d37;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+}
